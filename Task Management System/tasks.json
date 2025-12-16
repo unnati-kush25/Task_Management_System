@@ -1,0 +1,33 @@
+{
+    "Mahi": [
+        {
+            "id": 1,
+            "title": "java",
+            "description": "Important features",
+            "priority": "medium",
+            "due_date": "2020-10-09",
+            "completed": false,
+            "created_at": "2025-12-16 15:33:10"
+        }
+    ],
+    "nisha": [
+        {
+            "id": 1,
+            "title": "python",
+            "description": "oops",
+            "priority": "low",
+            "due_date": "2019",
+            "completed": false,
+            "created_at": "2025-12-16 15:36:34"
+        },
+        {
+            "id": 2,
+            "title": "java",
+            "description": "oops concept",
+            "priority": "low",
+            "due_date": "2026-08-09",
+            "completed": false,
+            "created_at": "2025-12-16 16:17:04"
+        }
+    ]
+}
